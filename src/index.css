@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "MyFont";
+  src: url("/public/FancyCutPro-LightItalic.woff2") format("woff2");
+}
+@font-face {
+  font-family: "poppins";
+  src: url("/public/Poppins-Regular.ttf");
+}
+@font-face {
+  font-family: "fancy";
+  src: url("/public/FancyCutCondPro-Light.woff2");
+}
+@font-face {
+  font-family: "fancyRegular";
+  src: url("/public/FancyCutPro-RegularItalic.woff2");
+}
